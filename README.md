@@ -67,7 +67,7 @@ Power the console on with the eject button, or hold eject during early boot, and
 
 ### Linux and macOS tools
 
-There's no full GUI flasher for Linux or macOS yet, so the scripts cover the same job (kinda):
+There's no full GUI flasher for Linux or macOS yet, so the scripts cover the same job (kinda)...
 
 Note on custom videos for Linux/macOS: converting arbitrary videos to WMV9/WMA needs Windows Media Foundation, which isn't available there. The scripts will embed a 1280x720 WMV9/VC-1 + WMA `.wmv` file, and the default release image already has a clip; for automatic conversion of mp4/mkv/etc. use the Windows flasher.
 
