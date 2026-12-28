@@ -89,8 +89,6 @@ Alongside the normal release image there's a trace-enabled debug image for troub
 
 Check the image's SHA-256 against the value on the release page.
 
-For the full step-by-step guide, Safe Menu reference, plugin and boot animation docs and troubleshooting, see the [Wiki](../../wiki).
-
 ## Credits
 
 Original Ringworm work: Máté and Pheeeeenom independently found the HFS+ bug. Máté Kukri and Lander Brandt independently found the [IPTV flaw](https://github.com/InvoxiPlayGames/x360-research/blob/master/exploits/iptv_session_key_overflow.md). [Xbox360FullChain](https://github.com/kmx360/Xbox360FullChain) by kmx360 documents Máté's USB-to-hypervisor path; Ringworm keeps XAM running to reach the dashboard.
