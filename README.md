@@ -1,6 +1,23 @@
+
+
 <p align="center">
   <img src="res/ringworm_logo.png" alt="Ringworm logo" width="420">
 </p>
+
+<p align="center">
+
+  <img src="https://github.com/tracezeromods/Ringworm-plus/blob/main/docs/flasher.png?raw=true" alt="Ringworm USB Flasher" width="480">
+  </a>
+  &nbsp;&nbsp;
+  <img src="https://github.com/tracezeromods/Ringworm-plus/blob/main/docs/safemenu.jpeg?raw=true" alt="Ringworm Safe Menu" width="360">
+</p>
+
+
+
+https://github.com/user-attachments/assets/0d04333c-0675-4848-bcc2-76a18834be86
+
+
+
 
 # Ringworm
 
