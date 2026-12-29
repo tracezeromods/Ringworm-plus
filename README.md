@@ -32,7 +32,9 @@ The 303-character copy reaches the kernel return address and stops four bytes be
 > **Source code notice:** The source code and build inputs for this release are not public. They won't be released until the original Ringworm source code is made public. For now this project ships as prebuilt images and tools only.
 
 
-### RingwormLoader
+## RingwormLoader
+
+### Check out the [Wiki](https://github.com/tracezeromods/Ringworm-plus/wiki)
 
 - Replaces the old tiny `xxxx.xex` stage with a full loader. It applies the freeboot/hypervisor/kernel patches through the BadUpdate backdoor, loads `launch.xex` (DashLaunch) before the dashboard starts, and keeps the normal signed-dashboard boot path working.
 - Runs entirely from the exploit USB. Nothing else needs to be connected to boot.
